@@ -1,4 +1,4 @@
-import type { Bit } from '@dcs/shared';
+import type { Bit } from '@vsc-dcs/shared';
 import type { ComponentDefinition } from '../types.js';
 import { bitAnd, bitOr, bitNot, bitXor, singleBit } from './bitLogic.js';
 

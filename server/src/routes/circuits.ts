@@ -1,7 +1,7 @@
 import { Router } from 'express';
 import fs from 'node:fs';
 import path from 'node:path';
-import { circuitFileSchema, SCHEMA_VERSION, type CircuitFile } from '@dcs/shared';
+import { circuitFileSchema, SCHEMA_VERSION, type CircuitFile } from '@vsc-dcs/shared';
 import { config } from '../config.js';
 import { openDatabase } from '../db/schema.js';
 import { loadCircuit } from '../db/loadCircuit.js';

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import type { Bit } from '@dcs/shared';
+import type { Bit } from '@vsc-dcs/shared';
 import { useEditorStore } from '../state/editorStore.js';
 import { generateTruthTable, type TruthTableResult } from '../model/simulation/truthTable.js';
 

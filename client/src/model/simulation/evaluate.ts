@@ -1,4 +1,4 @@
-import type { SignalValue } from '@dcs/shared';
+import type { SignalValue } from '@vsc-dcs/shared';
 import type { NetId, NodeId, SimGraph, SettleResult } from '../types.js';
 import { getComponentDefinition } from '../components/registry.js';
 import { allX, bitsEqual } from '../components/bitLogic.js';

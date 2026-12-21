@@ -8,7 +8,7 @@ import type {
   PinConnection,
   WaveformTrack,
   WireSegment,
-} from '@dcs/shared';
+} from '@vsc-dcs/shared';
 
 interface CircuitMetaRow {
   top_level_module_id: number;
@@ -86,7 +86,7 @@ function allRows<T>(statement: StatementSync, ...params: (number | string)[]): T
 export function loadCircuit(db: DatabaseSync): CircuitFile {
   const meta = db.prepare('SELECT * FROM circuit_meta WHERE id = 1').get() as unknown as CircuitMetaRow | undefined;
   if (!meta) {
-    throw new Error('circuit_meta row missing — file is not a valid DCS circuit');
+    throw new Error('circuit_meta row missing — file is not a valid VSC-DCS circuit');
   }
 
   const moduleRows = allRows<ModuleRow>(db.prepare('SELECT * FROM modules'));

@@ -1,4 +1,4 @@
-import type { SignalValue } from '@dcs/shared';
+import type { SignalValue } from '@vsc-dcs/shared';
 import type { SimGraph, SimNode, SettleResult } from '../types.js';
 import { getComponentDefinition } from '../components/registry.js';
 import { settle } from './evaluate.js';

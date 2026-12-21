@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import type { SimGraph, SimNet, SimNode } from '../types.js';
 import { settle } from '../simulation/evaluate.js';
 import { allX } from './bitLogic.js';
-import type { ComponentType } from '@dcs/shared';
+import type { ComponentType } from '@vsc-dcs/shared';
 
 function net(id: string): SimNet {
   return { id, bitWidth: 1, value: allX(1) };

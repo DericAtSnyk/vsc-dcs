@@ -55,7 +55,7 @@ export function FileBrowserScreen({ onOpen }: FileBrowserScreenProps) {
 
   return (
     <div style={{ padding: 24, color: '#e4e4e7', maxWidth: 480 }}>
-      <h1>Digital Circuit Simulator</h1>
+      <h1>VSC-DCS</h1>
       {error && <p style={{ color: '#f87171' }}>{error}</p>}
 
       <div style={{ display: 'flex', gap: 8, marginBottom: 16 }}>

@@ -1,4 +1,4 @@
-import type { ComponentInstance, ComponentType } from '@dcs/shared';
+import type { ComponentInstance, ComponentType } from '@vsc-dcs/shared';
 import { getComponentDefinition } from '../model/components/registry.js';
 
 export const GRID = 20;

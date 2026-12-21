@@ -1,4 +1,4 @@
-import type { Bit, SignalValue } from '@dcs/shared';
+import type { Bit, SignalValue } from '@vsc-dcs/shared';
 import type { ComponentDefinition } from '../types.js';
 import { allX, singleBit, bitAnd, bitOr, bitXor } from './bitLogic.js';
 import { getBusWidth } from './busOps.js';

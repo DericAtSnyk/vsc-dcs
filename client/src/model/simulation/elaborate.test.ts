@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import type { Module, ComponentInstance, Net, PinConnection, ModulePin } from '@dcs/shared';
+import type { Module, ComponentInstance, Net, PinConnection, ModulePin } from '@vsc-dcs/shared';
 import { elaborate, wouldCreateCycle, CircularSubcircuitError } from './elaborate.js';
 import { settle } from './evaluate.js';
 import { tick } from './clock.js';

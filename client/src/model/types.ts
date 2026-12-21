@@ -1,4 +1,4 @@
-import type { Bit, SignalValue, ComponentType } from '@dcs/shared';
+import type { Bit, SignalValue, ComponentType } from '@vsc-dcs/shared';
 
 export type NetId = string;
 export type NodeId = string;

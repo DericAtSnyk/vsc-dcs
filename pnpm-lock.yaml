@@ -10,7 +10,7 @@ importers:
 
   client:
     dependencies:
-      '@dcs/shared':
+      '@vsc-dcs/shared':
         specifier: workspace:*
         version: link:../shared
       react:
@@ -44,7 +44,7 @@ importers:
 
   server:
     dependencies:
-      '@dcs/shared':
+      '@vsc-dcs/shared':
         specifier: workspace:*
         version: link:../shared
       express:

@@ -1,4 +1,4 @@
-import type { Bit, Module } from '@dcs/shared';
+import type { Bit, Module } from '@vsc-dcs/shared';
 import type { SimGraph } from '../types.js';
 import { elaborate, rootNodeId } from './elaborate.js';
 import { settle } from './evaluate.js';

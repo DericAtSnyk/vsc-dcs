@@ -1,4 +1,4 @@
-import type { Bit, SignalValue } from '@dcs/shared';
+import type { Bit, SignalValue } from '@vsc-dcs/shared';
 
 export function bitColor(bit: Bit | undefined): string {
   switch (bit) {

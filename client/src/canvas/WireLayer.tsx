@@ -1,4 +1,4 @@
-import type { ComponentInstance, Module } from '@dcs/shared';
+import type { ComponentInstance, Module } from '@vsc-dcs/shared';
 import type { SimGraph } from '../model/types.js';
 import { getPinPosition } from './symbolGeometry.js';
 import { routeOrthogonal, pointsToPolylinePath } from './wireRouting.js';

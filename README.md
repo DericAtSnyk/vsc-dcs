@@ -1,4 +1,4 @@
-# Digital Circuit Simulator (DCS)
+# VSC-DCS
 
 A browser-based tool for building, running, and analyzing digital logic
 circuits — drag-and-drop schematic editing, live simulation, an adjustable

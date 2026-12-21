@@ -1,4 +1,4 @@
-import type { ComponentType } from '@dcs/shared';
+import type { ComponentType } from '@vsc-dcs/shared';
 import type { ComponentDefinition } from '../types.js';
 import { AND, OR, NOT, NAND, NOR, XOR, XNOR } from './gates.js';
 import { SWITCH, CLOCK, BUTTON, LED, VALUE_DISPLAY, SEVEN_SEG } from './io.js';

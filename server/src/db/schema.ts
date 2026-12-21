@@ -1,5 +1,5 @@
 import { DatabaseSync } from 'node:sqlite';
-import { SCHEMA_VERSION } from '@dcs/shared';
+import { SCHEMA_VERSION } from '@vsc-dcs/shared';
 
 const CREATE_TABLES_SQL = `
 CREATE TABLE IF NOT EXISTS circuit_meta (

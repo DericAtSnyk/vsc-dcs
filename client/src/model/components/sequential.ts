@@ -1,4 +1,4 @@
-import type { Bit, SignalValue } from '@dcs/shared';
+import type { Bit, SignalValue } from '@vsc-dcs/shared';
 import type { ComponentDefinition } from '../types.js';
 import { singleBit } from './bitLogic.js';
 

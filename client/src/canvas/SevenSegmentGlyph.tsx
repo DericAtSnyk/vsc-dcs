@@ -1,4 +1,4 @@
-import type { Bit } from '@dcs/shared';
+import type { Bit } from '@vsc-dcs/shared';
 import { bitColor } from './bitColor.js';
 
 interface SevenSegmentGlyphProps {
