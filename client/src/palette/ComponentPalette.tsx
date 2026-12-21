@@ -1,4 +1,4 @@
-import type { ComponentType } from '@dcs/shared';
+import type { ComponentType } from '@vsc-dcs/shared';
 import { useEditorStore } from '../state/editorStore.js';
 
 const SECTIONS: { title: string; items: { type: ComponentType; label: string }[] }[] = [
@@ -90,7 +90,7 @@ function MyModulesSection() {
           <div
             key={m.id}
             draggable
-            onDragStart={(e) => e.dataTransfer.setData('application/x-dcs-subcircuit-module-id', String(m.id))}
+            onDragStart={(e) => e.dataTransfer.setData('application/x-vsc-dcs-subcircuit-module-id', String(m.id))}
             style={itemStyle}
             title={`Place a sub-circuit instance of "${m.name}"`}
           >
@@ -116,7 +116,7 @@ export function ComponentPalette() {
               <div
                 key={type}
                 draggable
-                onDragStart={(e) => e.dataTransfer.setData('application/x-dcs-component-type', type)}
+                onDragStart={(e) => e.dataTransfer.setData('application/x-vsc-dcs-component-type', type)}
                 style={itemStyle}
               >
                 {label}

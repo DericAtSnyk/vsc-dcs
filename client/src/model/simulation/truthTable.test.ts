@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import type { Module, ComponentInstance, Net, PinConnection } from '@dcs/shared';
+import type { Module, ComponentInstance, Net, PinConnection } from '@vsc-dcs/shared';
 import { generateTruthTable } from './truthTable.js';
 import { tick } from './clock.js';
 import { elaborate } from './elaborate.js';

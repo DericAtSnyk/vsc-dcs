@@ -1,4 +1,4 @@
-import type { ComponentType } from '@dcs/shared';
+import type { ComponentType } from '@vsc-dcs/shared';
 import { useEditorStore, CONFIGURABLE_GATES, BUS_COMPONENTS, SELECT_COMPONENTS, BOUNDARY_MARKERS } from '../state/editorStore.js';
 
 interface PropertyField {

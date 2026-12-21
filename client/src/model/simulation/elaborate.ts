@@ -1,4 +1,4 @@
-import type { Module } from '@dcs/shared';
+import type { Module } from '@vsc-dcs/shared';
 import type { NetId, SimGraph, SimNode } from '../types.js';
 import { getComponentDefinition } from '../components/registry.js';
 import { allX } from '../components/bitLogic.js';

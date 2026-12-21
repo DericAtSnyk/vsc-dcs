@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import type { Module, ComponentInstance, Net, PinConnection } from '@dcs/shared';
+import type { Module, ComponentInstance, Net, PinConnection } from '@vsc-dcs/shared';
 import { getAutoTracks, sampleWaveform, pushSample, netKey, MAX_WAVEFORM_SAMPLES, type WaveformSample } from './waveform.js';
 import { elaborate } from './elaborate.js';
 import { tick } from './clock.js';

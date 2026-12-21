@@ -1,4 +1,4 @@
-import type { Bit, SignalValue } from '@dcs/shared';
+import type { Bit, SignalValue } from '@vsc-dcs/shared';
 
 // Standard tri-state (0/1/X) dominance rules: a determinate value that fully
 // determines the result "dominates" over X (unknown), matching how real HDL

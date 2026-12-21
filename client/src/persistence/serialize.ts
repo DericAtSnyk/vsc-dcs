@@ -1,4 +1,4 @@
-import type { CircuitFile } from '@dcs/shared';
+import type { CircuitFile } from '@vsc-dcs/shared';
 
 export interface CircuitListEntry {
   filename: string;

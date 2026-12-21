@@ -1,4 +1,4 @@
-import type { ComponentInstance } from '@dcs/shared';
+import type { ComponentInstance } from '@vsc-dcs/shared';
 import type { SimGraph } from '../model/types.js';
 import type { PinRef } from '../state/editorStore.js';
 import { getSymbolGeometry, getComponentCenter, type Point } from './symbolGeometry.js';

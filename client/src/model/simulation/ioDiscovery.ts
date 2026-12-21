@@ -1,4 +1,4 @@
-import type { ComponentInstance, ComponentType, Module } from '@dcs/shared';
+import type { ComponentInstance, ComponentType, Module } from '@vsc-dcs/shared';
 import { getComponentDefinition } from '../components/registry.js';
 
 export const SOURCE_TYPES: ComponentType[] = ['SWITCH', 'BUTTON', 'INPUT_PIN'];

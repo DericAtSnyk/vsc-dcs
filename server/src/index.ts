@@ -30,5 +30,5 @@ app.use((err: unknown, _req: express.Request, res: express.Response, _next: expr
 });
 
 app.listen(config.port, config.host, () => {
-  console.log(`DCS server listening on http://${config.host}:${config.port}`);
+  console.log(`VSC-DCS server listening on http://${config.host}:${config.port}`);
 });

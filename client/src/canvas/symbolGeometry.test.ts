@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import type { ComponentInstance } from '@dcs/shared';
+import type { ComponentInstance } from '@vsc-dcs/shared';
 import { getPinPosition, getComponentCenter } from './symbolGeometry.js';
 
 function makeComponent(overrides: Partial<ComponentInstance> = {}): ComponentInstance {

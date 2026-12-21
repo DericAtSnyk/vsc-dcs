@@ -1,5 +1,5 @@
 import type { DatabaseSync } from 'node:sqlite';
-import type { CircuitFile } from '@dcs/shared';
+import type { CircuitFile } from '@vsc-dcs/shared';
 
 // Order matters: children before parents, to satisfy foreign key constraints on delete.
 const TABLES_IN_DELETE_ORDER = [

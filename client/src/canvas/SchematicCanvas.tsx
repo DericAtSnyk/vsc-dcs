@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import type { ComponentType } from '@dcs/shared';
+import type { ComponentType } from '@vsc-dcs/shared';
 import { useEditorStore } from '../state/editorStore.js';
 import { ComponentSymbol } from './ComponentSymbol.js';
 import { WireLayer } from './WireLayer.js';
@@ -48,13 +48,13 @@ export function SchematicCanvas() {
     event.preventDefault();
     const point = clientToSvgPoint(event.clientX, event.clientY);
 
-    const subcircuitModuleId = event.dataTransfer.getData('application/x-dcs-subcircuit-module-id');
+    const subcircuitModuleId = event.dataTransfer.getData('application/x-vsc-dcs-subcircuit-module-id');
     if (subcircuitModuleId) {
       addSubcircuitInstance(Number(subcircuitModuleId), snapToGrid(point.x), snapToGrid(point.y));
       return;
     }
 
-    const type = event.dataTransfer.getData('application/x-dcs-component-type') as ComponentType;
+    const type = event.dataTransfer.getData('application/x-vsc-dcs-component-type') as ComponentType;
     if (!type) return;
     addComponent(type, snapToGrid(point.x), snapToGrid(point.y));
   }

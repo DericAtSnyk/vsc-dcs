@@ -8,8 +8,8 @@ import type {
   Net,
   PinConnection,
   WaveformTrack,
-} from '@dcs/shared';
-import { SCHEMA_VERSION } from '@dcs/shared';
+} from '@vsc-dcs/shared';
+import { SCHEMA_VERSION } from '@vsc-dcs/shared';
 import type { SimGraph } from '../model/types.js';
 import { elaborate, wouldCreateCycle } from '../model/simulation/elaborate.js';
 import { tick } from '../model/simulation/clock.js';

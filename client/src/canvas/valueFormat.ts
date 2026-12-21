@@ -1,4 +1,4 @@
-import type { SignalValue } from '@dcs/shared';
+import type { SignalValue } from '@vsc-dcs/shared';
 
 /** LSB-first bits -> unsigned integer, or null if any bit is undefined (X). */
 export function signalToNumber(signal: SignalValue): number | null {

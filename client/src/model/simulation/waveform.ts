@@ -1,4 +1,4 @@
-import type { ComponentInstance, Module, SignalValue } from '@dcs/shared';
+import type { ComponentInstance, Module, SignalValue } from '@vsc-dcs/shared';
 import type { SimGraph } from '../types.js';
 import { findSourceComponents, findSinkComponents, findClockComponents, labelFor, pinWidth } from './ioDiscovery.js';
 import { rootNodeId, rootNetId } from './elaborate.js';
